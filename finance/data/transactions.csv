@@ -1,0 +1,3 @@
+date,account,category,description,amount,type,notes
+2026-05-01,Checking,Income,Paycheck,0.00,inflow,replace with real amount
+2026-05-02,Credit Card,Food,Dining sample,0.00,outflow,replace with real amount

@@ -1,0 +1,4 @@
+account_name,account_type,institution,current_balance,interest_rate,minimum_payment,due_day,notes
+Checking,bank,Your Bank,0.00,0.00,0.00,,
+Credit Card,debt,Card Issuer,0.00,0.00,0.00,,
+Emergency Fund,savings,Your Bank,0.00,0.00,0.00,,
